@@ -1,5 +1,3 @@
-# Ignore Python virtual environment
-venv/
-
-# Ignore API keys and sensitive files
+# Ignore sensitive files and venv
 .env
+venv/

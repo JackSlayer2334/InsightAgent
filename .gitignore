@@ -1,15 +1,5 @@
-# Python
-__pycache__/
-*.pyc
-
-# Virtual env
-.venv/
+# Ignore Python virtual environment
 venv/
-env/
 
-# Models
-*.onnx
-*.pt
-
-# Cache
-.DS_Store
+# Ignore API keys and sensitive files
+.env
